@@ -1,6 +1,6 @@
 {
   "name": "practic_facial_ai",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Aplicación de reconocimiento facial con TypeScript y TensorFlow.js - Entorno de desarrollo robusto y type-safe para visión computacional",
   "main": "dist/index.js",
   "type": "module",
